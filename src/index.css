@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --bg-canvas: #f4ece1;
+  --bg-surface: #fbf7f2;
+  --bg-surface-hover: #f1e6d9;
+  --border-subtle: #decfc0;
+  --border-strong: #c9b6a4;
+  --text-primary: #1f1a17;
+  --text-secondary: #6e6054;
+  --accent-primary: #b85a2b;
+  --accent-hover: #96441e;
+  --accent-soft: rgba(184, 90, 43, 0.12);
+  --danger: #b54a45;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--bg-canvas);
+  scrollbar-color: var(--border-strong) var(--bg-canvas);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid var(--bg-canvas);
+  border-radius: 999px;
+  background: var(--border-strong);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.browser-css {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.browser-css h1,
+.browser-css h2,
+.browser-css h3,
+.browser-css h4 {
+  margin: 1.5em 0 0.5em;
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.browser-css p {
+  margin: 1em 0;
+}
+
+.browser-css a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+.browser-css ul,
+.browser-css ol {
+  margin: 1em 0;
+  padding-left: 1.5rem;
+}
+
+.browser-css img {
+  max-width: 100%;
+  border-radius: 0.75rem;
+}
